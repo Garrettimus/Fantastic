@@ -12,6 +12,10 @@ Conversão para MSX2 do arcade **Fantastic**, a versão do Galaga feita pela Tai
 - Vidas extras como no arcade: 20.000, 80.000 e depois a cada 80.000 pontos.
 - Tela de abertura do cartucho com marquee, moldura e créditos.
 
+## Para jogar
+
+A ROM pronta está em [`rom/Fantastic_MSX2.rom`](rom/Fantastic_MSX2.rom). Basta carregá-la como cartucho num MSX2 ou num emulador (openMSX, WebMSX, blueMSX).
+
 ## Controles
 
 | Ação | Teclado | Joystick |
