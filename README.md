@@ -4,6 +4,15 @@ Conversão para MSX2 do arcade **Fantastic**, a versão do Galaga feita pela Tai
 
 2026 - Garrettimus e I.A.
 
+## Telas
+
+| | |
+|:---:|:---:|
+| ![Tela de abertura](telas/abertura.png) | ![Demonstração](telas/demonstracao.png) |
+| Tela de abertura do cartucho | Demonstração (modo de atração) |
+| ![Ondas de entrada](telas/entrada.png) | ![Ataque](telas/ataque.png) |
+| Ondas de entrada | Formação e mergulhos |
+
 ## O jogo
 
 - Cartucho de 32 KB, sem mapper, para MSX2 (SCREEN 5, 60 quadros por segundo).
