@@ -40,3 +40,5 @@ O resultado é uma ROM de 32 KB que roda em qualquer MSX2 (ou emulador, como ope
 ## Aviso
 
 Projeto de fã, sem fins comerciais. Fantastic, Galaga, Galaxian e TAITO são marcas e obras de seus respectivos donos. A ROM original do arcade não faz parte deste repositório.
+
+Se algum detentor de direitos pedir a remoção, o conteúdo será retirado imediatamente.
